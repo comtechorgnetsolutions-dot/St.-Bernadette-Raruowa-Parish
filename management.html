@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143b35">
+  <meta name="description" content="Sample parish office management dashboard for St. Bernadette Raruowa Parish.">
+  <title>Parish Office | St. Bernadette Raruowa Parish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="portal-body dashboard-body">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="portal-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✝</span><span class="brand-copy"><strong>St. Bernadette</strong><small>Raruowa Parish · Catholic Diocese of Homa Bay</small></span></a>
+    <div class="dashboard-header-actions"><span class="sample-user"><span class="sample-avatar">SO</span><span>Sample staff view<small>Parish Secretary · demo only</small></span></span><a class="portal-back" href="index.html">← Public website</a></div>
+  </header>
+  <main id="main" class="dashboard-main">
+    <div class="sample-banner" role="note"><span aria-hidden="true">!</span><p><strong>Template data — not parish records.</strong> Every name, figure and entry below is fictional example content for layout testing. Nothing is saved or connected to a database.</p></div>
+    <section class="dashboard-welcome">
+      <div><p class="eyebrow">Parish office · sample workspace</p><h1>Good morning,<br><em>parish team.</em></h1><p>A preview of the tools planned to support parish administration.</p></div>
+      <span class="sample-date">DEMO SNAPSHOT · 15 DEC 2026</span>
+    </section>
+    <nav class="dashboard-nav" aria-label="Management sections">
+      <a class="selected" href="#overview">Overview</a><a href="#roles">Roles &amp; access</a><a href="#households">Households &amp; SCCs</a><a href="#sacraments">Sacramental register</a><a href="#office-notes">Office notes</a>
+    </nav>
+
+    <section id="overview" class="dashboard-stats" aria-label="Sample parish statistics">
+      <article class="stat-card"><span class="stat-label">HOUSEHOLDS</span><strong data-count-for="household-table">3</strong><span class="stat-note">fictional sample entries</span><span class="stat-symbol" aria-hidden="true">⌂</span></article>
+      <article class="stat-card"><span class="stat-label">SCC GROUPS</span><strong>3</strong><span class="stat-note">sample community names</span><span class="stat-symbol" aria-hidden="true">◉</span></article>
+      <article class="stat-card"><span class="stat-label">REGISTER ENTRIES</span><strong data-count-for="sacrament-table">3</strong><span class="stat-note">fictional register examples</span><span class="stat-symbol" aria-hidden="true">✦</span></article>
+      <article class="stat-card stat-card-gold"><span class="stat-label">NEEDS ATTENTION</span><strong>2</strong><span class="stat-note">sample follow-up reminders</span><span class="stat-symbol" aria-hidden="true">◇</span></article>
+    </section>
+
+    <section id="roles" class="dashboard-panel roles-panel">
+      <div class="panel-heading"><div><p class="eyebrow">Phase 2 · proposed role allocation</p><h2>Right access for each responsibility.</h2><p>Suggested staff positions and least-privilege boundaries. Parish leadership must approve appointments and access before launch.</p></div><span class="role-status">PROPOSED · NOT ASSIGNED</span></div>
+      <div class="role-grid">
+        <article class="role-card"><div class="role-card-heading"><span class="role-icon">✝</span><span class="role-slot">1 · APPOINTED CLERGY</span></div><h3>Parish Priest</h3><p>Approves sacramental entries and sensitive pastoral record corrections; reviews parish-wide operational summaries.</p><span class="role-access">APPROVE · PASTORAL OVERSIGHT</span></article>
+        <article class="role-card"><div class="role-card-heading"><span class="role-icon">▤</span><span class="role-slot">1 · PARISH OFFICE</span></div><h3>Parish Secretary</h3><p>Maintains household and SCC directory, schedules, notices and intention requests; routes sacramental and finance work to authorized staff.</p><span class="role-access">HOUSEHOLDS · SCHEDULES · REQUESTS</span></article>
+        <article class="role-card"><div class="role-card-heading"><span class="role-icon">✦</span><span class="role-slot">1 · AUTHORIZED REGISTRAR</span></div><h3>Sacramental Registrar</h3><p>Creates and corrects sacramental record drafts; submits changes for clergy approval and keeps a traceable source reference.</p><span class="role-access">SACRAMENTAL RECORDS · NO FINANCE</span></article>
+        <article class="role-card"><div class="role-card-heading"><span class="role-icon">KES</span><span class="role-slot">1 · FINANCE TEAM</span></div><h3>Finance Officer</h3><p>Handles giving reconciliation, finance reports and exceptions after M-Pesa integration is approved and enabled.</p><span class="role-access">FINANCE · NO SACRAMENTAL RECORDS</span></article>
+        <article class="role-card"><div class="role-card-heading"><span class="role-icon">◉</span><span class="role-slot">PER APPROVED OUTSTATION</span></div><h3>Outstation / SCC Coordinator</h3><p>Maintains only their assigned community directory and submits updates to the parish office; no parish-wide exports.</p><span class="role-access">ASSIGNED COMMUNITY ONLY</span></article>
+        <article class="role-card"><div class="role-card-heading"><span class="role-icon">⌕</span><span class="role-slot">INDEPENDENT REVIEWER</span></div><h3>Read-only Auditor</h3><p>Reviews approved finance summaries and audit history; cannot create, change, approve or delete records.</p><span class="role-access">READ ONLY · NO RECORD CONTENT BY DEFAULT</span></article>
+        <article class="role-card role-card-admin"><div class="role-card-heading"><span class="role-icon">⚙</span><span class="role-slot">PARISH-APPROVED TECHNICAL OWNER</span></div><h3>System Administrator</h3><p>Manages accounts, role grants and configuration only. No access to sacramental or finance content unless separately approved and audited.</p><span class="role-access">ACCOUNTS &amp; CONFIGURATION · LEAST PRIVILEGE</span></article>
+      </div>
+      <div class="role-policy"><span aria-hidden="true">◇</span><p><strong>Assignment template:</strong> leave each person unassigned until the parish priest approves the appointment, identity and scope. Use individual accounts, MFA, time-limited access where possible and audit every grant or change. Never share accounts.</p></div>
+      <details class="permission-details"><summary>View permission boundaries by role</summary>
+        <div class="table-scroll"><table class="data-table permission-table">
+          <thead><tr><th>ROLE</th><th>HOUSEHOLDS / SCC</th><th>SACRAMENTS</th><th>FINANCE</th><th>ROLE MANAGEMENT</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Parish Priest</strong></td><td>Parish oversight</td><td>Review / approve</td><td>Summary only</td><td>Approve grants</td></tr>
+            <tr><td><strong>Parish Secretary</strong></td><td>Manage parish directory</td><td>No access by default</td><td>No access</td><td>No access</td></tr>
+            <tr><td><strong>Sacramental Registrar</strong></td><td>Minimum lookup only</td><td>Draft / correct; clergy approval</td><td>No access</td><td>No access</td></tr>
+            <tr><td><strong>Finance Officer</strong></td><td>No access</td><td>No access</td><td>Reconcile / report</td><td>No access</td></tr>
+            <tr><td><strong>Outstation / SCC Coordinator</strong></td><td>Assigned group only</td><td>No access</td><td>No access</td><td>No access</td></tr>
+            <tr><td><strong>Read-only Auditor</strong></td><td>No access</td><td>No access</td><td>Approved reports only</td><td>Audit history only</td></tr>
+            <tr><td><strong>System Administrator</strong></td><td>No content access</td><td>No content access</td><td>No content access</td><td>Accounts / configuration</td></tr>
+          </tbody>
+        </table></div>
+        <p class="permission-note">These are proposed defaults, not active access controls. Final permissions require parish and diocesan approval and must be enforced by a server-side authorization layer.</p>
+      </details>
+    </section>
+
+    <section id="households" class="dashboard-panel">
+      <div class="panel-heading"><div><p class="eyebrow">Phase 2 · census</p><h2>Households &amp; communities</h2><p>Illustrative household records and example Jumuiya assignments.</p></div><a class="button button-primary" href="#household-template">＋ Add household</a></div>
+      <div class="table-tools"><label class="search-field"><span aria-hidden="true">⌕</span><input type="search" data-table-search="household-table" placeholder="Search sample households" aria-label="Search sample households"></label><span class="table-hint">Showing fictional template entries</span></div>
+      <div class="table-scroll"><table class="data-table" id="household-table">
+        <thead><tr><th>HOUSEHOLD</th><th>SCC / JUMUIYA</th><th>OUTSTATION</th><th>MEMBERS</th><th>STATUS</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Sample Household A</strong><small>Template ID · H-001</small></td><td>St. Mary Jumuiya</td><td>Sample Outstation 1</td><td>5</td><td><span class="status-pill status-active">Example record</span></td></tr>
+          <tr><td><strong>Sample Household B</strong><small>Template ID · H-002</small></td><td>St. Joseph Jumuiya</td><td>Sample Outstation 2</td><td>3</td><td><span class="status-pill status-active">Example record</span></td></tr>
+          <tr><td><strong>Sample Household C</strong><small>Template ID · H-003</small></td><td>St. Bernadette Jumuiya</td><td>Sample Outstation 1</td><td>4</td><td><span class="status-pill status-pending">Needs verification</span></td></tr>
+        </tbody>
+      </table></div>
+      <details class="template-form" id="household-template">
+        <summary>Preview household registration fields</summary>
+        <form data-demo-form data-success="Preview only. This sample household was not saved.">
+          <div class="form-grid"><label>Household display name<input name="household" placeholder="e.g. Sample Household D" required></label><label>SCC / Jumuiya<input name="scc" placeholder="e.g. Sample Jumuiya" required></label><label>Outstation<input name="outstation" placeholder="e.g. Sample Outstation" required></label></div>
+          <button class="button button-primary" type="submit">Preview registration</button><p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </details>
+    </section>
+
+    <section id="sacraments" class="dashboard-panel">
+      <div class="panel-heading"><div><p class="eyebrow">Restricted staff records · sample only</p><h2>Sacramental register</h2><p>Fictional examples show the proposed register layout. No real sacramental data is included.</p></div><a class="text-link dashboard-link" href="#register-template">View entry template <span aria-hidden="true">↓</span></a></div>
+      <div class="table-tools"><label class="search-field"><span aria-hidden="true">⌕</span><input type="search" data-table-search="sacrament-table" placeholder="Search sample register" aria-label="Search sample sacramental register"></label><span class="table-hint">Names and register references are invented</span></div>
+      <div class="table-scroll"><table class="data-table" id="sacrament-table">
+        <thead><tr><th>REGISTER REF.</th><th>RECORD TYPE</th><th>NAME</th><th>DATE</th><th>REVIEW</th></tr></thead>
+        <tbody>
+          <tr><td><strong>DEMO-BAP-001</strong></td><td>Baptism</td><td>Example Person A</td><td>12 Oct 2025</td><td><span class="status-pill status-active">Sample entry</span></td></tr>
+          <tr><td><strong>DEMO-COM-002</strong></td><td>First Communion</td><td>Example Person B</td><td>24 Nov 2025</td><td><span class="status-pill status-active">Sample entry</span></td></tr>
+          <tr><td><strong>DEMO-MAT-003</strong></td><td>Marriage</td><td>Example Couple C</td><td>06 Sep 2024</td><td><span class="status-pill status-pending">Verify source</span></td></tr>
+        </tbody>
+      </table></div>
+      <details class="template-form" id="register-template">
+        <summary>Preview sacramental entry fields</summary>
+        <form data-demo-form data-success="Preview only. No sacramental record was created.">
+          <div class="form-grid"><label>Register reference<input name="reference" placeholder="e.g. DEMO-BAP-004" required></label><label>Sacrament<select name="sacrament" required><option value="">Choose a sample type</option><option>Baptism</option><option>First Communion</option><option>Confirmation</option><option>Marriage</option></select></label><label>Person / family label<input name="person" placeholder="Use a fictional label only" required></label><label>Date<input name="date" type="date" required></label></div>
+          <button class="button button-primary" type="submit">Preview register entry</button><p class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </details>
+    </section>
+
+    <section id="office-notes" class="office-note-grid">
+      <article class="office-note"><p class="eyebrow">Sample follow-up · 01</p><h3>Confirm outstation directory</h3><p>Replace the sample outstation labels with names and service details verified by parish leadership.</p><span>CONTENT REVIEW · TEMPLATE</span></article>
+      <article class="office-note office-note-green"><p class="eyebrow">Data protection reminder</p><h3>Digitize with care.</h3><p>Use approved access roles, a verified source book and a second-person review when entering real sacramental records.</p><a href="developer-guide.html">Read the safeguards <span aria-hidden="true">→</span></a></article>
+    </section>
+    <div class="portal-footnote"><span aria-hidden="true">◇</span><p>This front-end preview does not authenticate staff, store information or provide a secure record system. Do not enter personal, household or sacramental data.</p></div>
+  </main>
+  <footer class="portal-footer"><a href="developer-guide.html">Read the developer guide</a><span>·</span><a href="christian.html">Parishioner portal preview</a><span>·</span><a href="index.html">Public website</a></footer>
+</body>
+</html>

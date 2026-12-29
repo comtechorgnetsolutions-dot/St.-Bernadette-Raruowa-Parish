@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.next/
+.vercel/
+drizzle/meta/_journal.json.tmp
+local*.db
+coverage/
+npm-debug.log*
+next-env.d.ts

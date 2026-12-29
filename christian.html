@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#143b35">
+  <meta name="description" content="Sample parishioner portal dashboard for St. Bernadette Raruowa Parish.">
+  <title>My Parish | St. Bernadette Raruowa Parish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body class="portal-body dashboard-body christian-dashboard">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="portal-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">✝</span><span class="brand-copy"><strong>St. Bernadette</strong><small>Raruowa Parish · Catholic Diocese of Homa Bay</small></span></a>
+    <div class="dashboard-header-actions"><span class="sample-user"><span class="sample-avatar member-avatar">SP</span><span>Sample parishioner<small>Demo account · not signed in</small></span></span><a class="portal-back" href="index.html">← Public website</a></div>
+  </header>
+  <main id="main" class="dashboard-main member-main">
+    <div class="sample-banner" role="note"><span aria-hidden="true">!</span><p><strong>Template data — not a real account.</strong> The household, giving figures and notices below are fictional examples. This page is not signed in and nothing is sent, stored or linked to M-Pesa.</p></div>
+    <section class="member-welcome">
+      <div><p class="eyebrow">Your parish · sample portal</p><h1>Welcome,<br><em>Sample Parishioner.</em></h1><p>A preview of the parish services planned for Phase 4.</p></div>
+      <article class="member-community-card"><span class="member-card-icon" aria-hidden="true">◉</span><span class="stat-label">SAMPLE COMMUNITY</span><strong>St. Mary Jumuiya</strong><small>Sample Outstation 1 · replace with confirmed details</small></article>
+    </section>
+    <nav class="dashboard-nav member-nav" aria-label="Parishioner portal sections">
+      <a class="selected" href="#my-parish">My parish</a><a href="#giving">Giving</a><a href="#intentions">Mass intentions</a><a href="#updates">Parish updates</a>
+    </nav>
+
+    <section id="my-parish" class="member-overview-grid">
+      <article class="member-feature-card"><p class="eyebrow light">This week · sample schedule</p><h2>Gather in prayer.</h2><div class="member-mass-time"><span>Sunday Mass</span><strong>Time to be confirmed</strong></div><p>Ask the parish office to confirm Mass times and outstation arrangements.</p><a href="index.html#mass-times">See public parish information <span aria-hidden="true">→</span></a></article>
+      <article class="member-stat-card"><span class="stat-label">SAMPLE GIVING · 2026</span><strong class="sample-amount">KES 4,500</strong><p>Illustrative total only<br>Jan–Dec sample period</p><span class="sample-chip">FICTIONAL FIGURE</span></article>
+      <article class="member-stat-card"><span class="stat-label">UPCOMING INTENTION</span><strong class="intention-example">For peace and unity</strong><p>Example request · Pending review</p><span class="sample-chip">NOT SUBMITTED</span></article>
+    </section>
+
+    <section id="giving" class="dashboard-panel">
+      <div class="panel-heading"><div><p class="eyebrow">Your giving · sample statement</p><h2>Giving history</h2><p>Example entries show how a private statement could look after secure sign-in is implemented.</p></div><span class="statement-year">SAMPLE YEAR · 2026</span></div>
+      <div class="table-scroll"><table class="data-table member-table">
+        <thead><tr><th>DATE</th><th>GIVING TYPE</th><th>REFERENCE</th><th>AMOUNT</th><th>STATUS</th></tr></thead>
+        <tbody>
+          <tr><td>06 Dec 2026</td><td>Sunday offering</td><td>DEMO-REF-001</td><td>KES 1,000</td><td><span class="status-pill status-active">Sample</span></td></tr>
+          <tr><td>15 Nov 2026</td><td>Thanksgiving</td><td>DEMO-REF-002</td><td>KES 2,000</td><td><span class="status-pill status-active">Sample</span></td></tr>
+          <tr><td>04 Oct 2026</td><td>Sunday offering</td><td>DEMO-REF-003</td><td>KES 1,500</td><td><span class="status-pill status-active">Sample</span></td></tr>
+        </tbody>
+      </table></div>
+      <p class="statement-note">Amounts and references are fictional. No payment was made or reconciled.</p>
+    </section>
+
+    <section id="intentions" class="dashboard-panel intention-panel">
+      <div class="panel-heading"><div><p class="eyebrow">Prayer &amp; remembrance</p><h2>Request a Mass intention</h2><p>Use this example form to preview the information the parish may request.</p></div><span class="intention-symbol" aria-hidden="true">✝</span></div>
+      <form class="intention-form" data-demo-form data-success="Preview only. Your intention was not sent to the parish.">
+        <div class="form-grid"><label>Intention type<select name="type" required><option value="">Choose a sample intention</option><option>Thanksgiving</option><option>For the sick</option><option>In memory of a loved one</option><option>Special intention</option></select></label><label>Requested date<input type="date" name="date" required></label><label class="form-span">Intention note<textarea name="intention" rows="3" placeholder="Enter a fictional example only" required></textarea></label></div>
+        <div class="form-submit-row"><button class="button button-primary" type="submit">Preview request <span aria-hidden="true">→</span></button><p class="form-message" role="status" aria-live="polite"></p></div>
+      </form>
+    </section>
+
+    <section id="updates" class="member-updates">
+      <div class="member-updates-heading"><p class="eyebrow">Parish life · sample notices</p><h2>News from our community.</h2></div>
+      <article class="member-notice"><span class="notice-date">SAMPLE<br>01</span><div><span class="notice-category">PARISH ANNOUNCEMENT · TEMPLATE</span><h3>Outstation gathering details</h3><p>Replace this sample with a parish-verified notice, date and location before publishing.</p></div><span class="notice-arrow" aria-hidden="true">↗</span></article>
+      <article class="member-notice"><span class="notice-date notice-date-gold">SAMPLE<br>02</span><div><span class="notice-category">FORMATION · TEMPLATE</span><h3>Sacramental preparation</h3><p>Confirm registration dates and contact details with parish leadership before sharing.</p></div><span class="notice-arrow" aria-hidden="true">↗</span></article>
+      <p class="sms-consent-note"><span aria-hidden="true">◇</span> SMS notices are not enabled. A production service should send messages only after parishioner opt-in.</p>
+    </section>
+    <div class="portal-footnote"><span aria-hidden="true">◇</span><p>This dashboard is a visual prototype. Sign-in, account privacy, giving statements, Mass intention delivery and SMS are not connected. Do not enter real personal information.</p></div>
+  </main>
+  <footer class="portal-footer"><a href="/developer-guide.html">Read the developer guide</a><span>·</span><a href="/management">Parish office preview</a><span>·</span><a href="/">Public website</a></footer>
+</body>
+</html>
